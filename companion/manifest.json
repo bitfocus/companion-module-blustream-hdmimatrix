@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "blustream-hdmimatrix",
+	"name": "blustream-hdmimatrix",
+	"shortname": "BLUSTREAM-MATRIX",
+	"description": "Controls Blustream HDMI and HDBaseT matrix switchers over Telnet",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-blustream-hdmimatrix.git",
+	"bugs": "https://github.com/bitfocus/companion-module-blustream-hdmimatrix/issues",
+	"maintainers": [
+		{
+			"name": "James Rankin",
+			"email": "james@rankinfamily.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Blustream",
+	"products": ["HDMI Matrix"],
+	"keywords": ["HDMI Matrix", "HDBaseT"]
+}
